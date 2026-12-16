@@ -34,28 +34,6 @@
     />
 
     <link rel="stylesheet" href="assets/css/main.css" />
-    <style>
-      @media (min-width: 1200px) {
-        #planes .plans-grid {
-          display: grid;
-          grid-template-columns: repeat(4, minmax(0, 1fr));
-          gap: 1rem;
-          align-items: stretch;
-        }
-        #planes .plan-card {
-          min-width: 0;
-          height: 100%;
-        }
-        #planes .plan-price {
-          font-size: 2rem;
-          line-height: 1.1;
-          overflow-wrap: anywhere;
-        }
-        #planes .plan-meta li {
-          overflow-wrap: anywhere;
-        }
-      }
-    </style>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -74,19 +52,13 @@
           {
             "@type": "Offer",
             "name": "Plan Pro",
-            "price": "349.00",
-            "priceCurrency": "MXN"
-          },
-          {
-            "@type": "Offer",
-            "name": "Plan Scale",
-            "price": "699.00",
+            "price": "499.00",
             "priceCurrency": "MXN"
           },
           {
             "@type": "Offer",
             "name": "Plan Empresarial",
-            "priceSpecification": "Bajo cotización",
+            "price": "999.00",
             "priceCurrency": "MXN"
           }
         ]
@@ -127,6 +99,7 @@
         <nav class="nav-main" aria-label="Principal">
           <a href="#caracteristicas">Características</a>
           <a href="#planes">Planes</a>
+          <a href="mercadolibre/">Mercado Libre</a>
         </nav>
         <div class="header-actions">
           <a class="btn btn-ghost" href="https://app.facturiva.com/login">Iniciar sesión</a>
@@ -165,7 +138,8 @@
         <div class="container">
           <h2 id="feat-title" class="section-title">Todo lo esencial para cumplir en México</h2>
           <p class="section-intro">
-            Timbres, Cancelaciones, y todo lo necesario para comenzar a facturar.
+            Misma línea visual y valores de producto que verás al entrar al sistema: claridad, seguridad y foco en el
+            timbrado.
           </p>
           <div class="feature-grid">
             <article class="feature-card">
@@ -224,68 +198,48 @@
         <div class="container">
           <h2 id="planes-title" class="section-title">Planes</h2>
           <p class="section-intro">
-            Planes mensuales en MXN con timbres incluidos, timbre extra según plan y acceso a API en planes seleccionados.
+            Precios de referencia en MXN (mensual), alineados con los planes del sistema. Podrás contratar o cambiar de
+            plan dentro de la aplicación.
           </p>
           <div class="plans-grid">
             <article class="plan-card">
               <p class="plan-code">basic</p>
               <h3>Básico</h3>
-              <p class="plan-price">MXN $199.00<span>/mes</span></p>
-              <p class="plan-credits">30 timbres incluidos</p>
+              <p class="plan-price">$199.00<span>/mes</span></p>
+              <p class="plan-credits">50 créditos incluidos</p>
               <ul class="plan-meta">
-                <li><strong>Timbre extra:</strong> MXN $1.10</li>
-                <li><strong>API:</strong> No</li>
-                <li><strong>Usuarios:</strong> 2</li>
-                <li><strong>RFC / org.:</strong> 1</li>
-                <li><strong>Soporte:</strong> Básico</li>
+                <li><strong>API pública:</strong> No</li>
+                <li><strong>Usuarios:</strong> hasta 3</li>
+                <li><strong>RFC / organizaciones:</strong> 1</li>
+                <li><strong>Crédito extra (aprox.):</strong> $9.00</li>
               </ul>
               <a class="btn btn-outline btn-block" href="https://app.facturiva.com/register">Crear cuenta</a>
             </article>
-
             <article class="plan-card featured">
               <p class="plan-code">pro</p>
               <h3>Pro</h3>
-              <p class="plan-price">MXN $349.00<span>/mes</span></p>
-              <p class="plan-credits">100 timbres incluidos</p>
+              <p class="plan-price">$499.00<span>/mes</span></p>
+              <p class="plan-credits">250 créditos incluidos</p>
               <ul class="plan-meta">
-                <li><strong>Timbre extra:</strong> MXN $0.95</li>
-                <li><strong>API:</strong> Sí</li>
-                <li><strong>Usuarios:</strong> 5</li>
-                <li><strong>RFC / org.:</strong> 3</li>
-                <li><strong>Soporte:</strong> Estándar</li>
+                <li><strong>API pública:</strong> Sí</li>
+                <li><strong>Usuarios:</strong> hasta 10</li>
+                <li><strong>RFC / organizaciones:</strong> 2</li>
+                <li><strong>Crédito extra (aprox.):</strong> $7.00</li>
               </ul>
               <a class="btn btn-primary btn-block" href="https://app.facturiva.com/register">Crear cuenta</a>
             </article>
-
-            <article class="plan-card">
-              <p class="plan-code">scale</p>
-              <h3>Scale</h3>
-              <p class="plan-price">MXN $699.00<span>/mes</span></p>
-              <p class="plan-credits">500 timbres incluidos</p>
-              <ul class="plan-meta">
-                <li><strong>Timbre extra:</strong> MXN $0.80</li>
-                <li><strong>API:</strong> Sí</li>
-                <li><strong>Usuarios:</strong> 15</li>
-                <li><strong>RFC / org.:</strong> 10</li>
-                <li><strong>Soporte:</strong> Premium</li>
-              </ul>
-              <a class="btn btn-outline btn-block" href="https://app.facturiva.com/register">Crear cuenta</a>
-            </article>
-
             <article class="plan-card">
               <p class="plan-code">enterprise</p>
               <h3>Empresarial</h3>
-              <p class="plan-price">Bajo cotización</p>
-              <p class="plan-credits">Timbres personalizados</p>
+              <p class="plan-price">$999.00<span>/mes</span></p>
+              <p class="plan-credits">1000 créditos incluidos</p>
               <ul class="plan-meta">
-                <li><strong>Modalidad:</strong> Solo cotización</li>
-                <li><strong>Timbre extra:</strong> Según volumen</li>
-                <li><strong>API:</strong> Sí</li>
-                <li><strong>Usuarios:</strong> Personalizado</li>
-                <li><strong>RFC / org.:</strong> Personalizado</li>
-                <li><strong>Soporte:</strong> Prioritario</li>
+                <li><strong>API pública:</strong> Sí</li>
+                <li><strong>Usuarios:</strong> ilimitados</li>
+                <li><strong>RFC / organizaciones:</strong> ilimitados</li>
+                <li><strong>Crédito extra (aprox.):</strong> $5.00</li>
               </ul>
-              <a class="btn btn-outline btn-block" href="https://app.facturiva.com/register">Solicitar información</a>
+              <a class="btn btn-outline btn-block" href="https://app.facturiva.com/register">Crear cuenta</a>
             </article>
           </div>
         </div>
@@ -294,6 +248,7 @@
       <section class="cta-band" aria-labelledby="cta-title">
         <div class="container cta-inner">
           <h2 id="cta-title">¿Listo para facturar con Facturiva?</h2>
+          <p>El registro y el acceso al panel se hacen en el subdominio de la aplicación.</p>
           <div class="cta-actions">
             <a class="btn btn-primary" href="https://app.facturiva.com/register">Registrarse</a>
             <a class="btn btn-outline" href="https://app.facturiva.com/login">Iniciar sesión</a>
@@ -303,56 +258,24 @@
     </main>
 
     <footer class="site-footer">
-      <div class="container">
-        <div class="footer-grid">
-          <div class="footer-brand">
-            <a class="brand" href="#inicio">
-              <img src="assets/brand/facturiva_icon.svg" alt="" width="36" height="36" decoding="async" />
-              <span>Facturiva</span>
-            </a>
-          </div>
-          <div class="footer-legal">
-            <nav class="footer-legal-nav" aria-label="Información legal">
-              <button type="button" class="legal-trigger" data-legal-open="terms">Términos y condiciones</button>
-              <span class="footer-legal-sep" aria-hidden="true">·</span>
-              <button type="button" class="legal-trigger" data-legal-open="privacy">Aviso de privacidad</button>
-            </nav>
-            <p>
-              © 2026 Facturiva Soluciones Tecnologicas de Infraestructura y Sistemas, SAS de CV | Un sitio desarrollado y
-              hospedado por
-              <a href="https://solucionesmarva.com" rel="noopener noreferrer">Soluciones Marva</a>
-            </p>
-          </div>
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="#inicio">
+            <img src="assets/brand/facturiva_icon.svg" alt="" width="36" height="36" decoding="async" />
+            <span>Facturiva</span>
+          </a>
         </div>
-        <div class="footer-stores" aria-label="Descargar la app Facturiva">
-          <a
-            class="footer-store-link"
-            href="https://app.facturiva.com/enlaces/movil/app-store"
-            rel="noopener noreferrer"
-          >
-            <img
-              src="assets/badges/Download_on_the_App_Store_Badge_ESMX_RGB_blk_100217.svg"
-              alt="Descargar en App Store"
-              width="120"
-              height="40"
-              decoding="async"
-              loading="lazy"
-            />
-          </a>
-          <a
-            class="footer-store-link"
-            href="https://app.facturiva.com/enlaces/movil/google-play"
-            rel="noopener noreferrer"
-          >
-            <img
-              src="assets/badges/GetItOnGooglePlay_Badge_Web_color_Spanish-LATAM.svg"
-              alt="Consíguela en Google Play"
-              width="239"
-              height="71"
-              decoding="async"
-              loading="lazy"
-            />
-          </a>
+        <div class="footer-legal">
+          <nav class="footer-legal-nav" aria-label="Información legal">
+            <button type="button" class="legal-trigger" data-legal-open="terms">Términos y condiciones</button>
+            <span class="footer-legal-sep" aria-hidden="true">·</span>
+            <button type="button" class="legal-trigger" data-legal-open="privacy">Aviso de privacidad</button>
+          </nav>
+          <p>
+            © 2026 Facturiva Soluciones Tecnologicas de Infraestructura y Sistemas, SAS de CV | Un sitio desarrollado y
+            hospedado por
+            <a href="https://solucionesmarva.com" rel="noopener noreferrer">Soluciones Marva</a>
+          </p>
         </div>
       </div>
     </footer>
@@ -1040,7 +963,22 @@
     </dialog>
 
     <script src="assets/js/main.js" defer></script>
-	<script type="text/javascript" id="1c44f8b81a2aac6654fdf99b90a36d03" src="//chat.facturiva.com/script.php?id=1c44f8b81a2aac6654fdf99b90a36d03" defer></script>
-  <script src="https://crmwa.solucionesmarva.com/webchat/widget.js" data-brand-name="FactuBot" data-subtitle="Facturiva" defer></script>
-</body>
+    <script
+      src="https://crmwa.solucionesmarva.com/webchat/widget.js"
+      data-api-base="https://crmwa.solucionesmarva.com"
+      data-position="left"
+      data-launcher-avatar="1"
+      data-brand-name="FactuBot"
+      data-subtitle="Facturiva"
+      data-placeholder="Escribe tu mensaje..."
+      data-logo-url="https://www.facturiva.com/assets/brand/facturiva_icon.svg"
+      data-primary="#22C55E"
+      data-primary-hover="#16A34A"
+      data-gradient-to="#15803D"
+      data-accent="#0B5ED7"
+      data-background="#F0FDF4"
+      data-text="#0F172A"
+      defer
+    ></script>
+  </body>
 </html>

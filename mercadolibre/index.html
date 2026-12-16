@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Facturiva se integra con Mercado Libre en México para que el comprador solicite su CFDI y el vendedor imprima el ticket del pedido."
+    />
+    <meta name="robots" content="index, follow" />
+    <title>Integración con Mercado Libre — Facturiva</title>
+    <link rel="canonical" href="https://facturiva.com/mercadolibre/" />
+    <link rel="icon" href="../assets/brand/facturiva_icon.svg" type="image/svg+xml" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; frame-ancestors 'none'"
+    />
+    <link rel="stylesheet" href="../assets/css/main.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Ir al contenido</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="../">
+          <img src="../assets/brand/facturiva_icon.svg" alt="" width="40" height="40" />
+          <span>Facturiva</span>
+        </a>
+        <nav class="nav-main" aria-label="Principal">
+          <a href="../#caracteristicas">Características</a>
+          <a href="../#planes">Planes</a>
+          <a href="./">Mercado Libre</a>
+        </nav>
+        <div class="header-actions">
+          <a class="btn btn-ghost" href="https://app.facturiva.com/login">Iniciar sesión</a>
+          <a class="btn btn-primary" href="https://app.facturiva.com/register">Crear cuenta</a>
+        </div>
+      </div>
+    </header>
+    <main id="contenido">
+      <section class="hero" aria-labelledby="ml-title">
+        <div class="container hero-inner">
+          <div>
+            <h1 id="ml-title">Integración con Mercado Libre</h1>
+            <p class="hero-lead">
+              Facturiva ayuda al vendedor de Mercado Libre en México a entregar la factura de una venta pagada
+              cuando el comprador captura sus datos fiscales, y a imprimir el ticket del pedido en la oficina.
+            </p>
+            <p class="hero-lead">
+              Facturiva no es Mercado Libre. Esta aplicación no está certificada ni patrocinada por Mercado Libre.
+            </p>
+          </div>
+          <div class="hero-visual">
+            <span class="ml-logo-frame">
+              <img
+                src="../assets/brand/ml-es-rgb-color-izquierda.png"
+                alt="Mercado Libre"
+                width="465"
+                height="119"
+              />
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="hace">
+        <div class="container">
+          <h2 id="hace" class="section-title">Qué hace</h2>
+          <p class="section-intro">
+            Cada vendedor conecta su propia cuenta. El primer uso previsto es Tlalpujahua Store; la misma conexión
+            sirve a cualquier cuenta de Facturiva.
+          </p>
+          <div class="feature-grid">
+            <article class="feature-card">
+              <h3>Autofactura CFDI</h3>
+              <p>
+                Cuando la venta queda pagada, el comprador recibe un enlace de un solo uso. Ahí captura su RFC y sus
+                datos fiscales. La factura se timbra solo si envía el formulario. El total es lo que pagó, con
+                descuentos, cupones, bonificaciones y envío.
+              </p>
+            </article>
+            <article class="feature-card">
+              <h3>Ticket del pedido</h3>
+              <p>
+                Se arma un ticket de 58 mm con la orden, artículos, cantidades, SKU, comprador, envío y notas, y el
+                encabezado MERCADO LIBRE. Lo imprime un agente en la red de la oficina.
+              </p>
+            </article>
+            <article class="feature-card">
+              <h3>Mensaje postventa</h3>
+              <p>
+                Si el vendedor lo activa, el enlace se manda por la mensajería de la venta, en un texto breve para el
+                comprador. Ese envío nace apagado.
+              </p>
+            </article>
+            <article class="feature-card">
+              <h3>Lo que no hace</h3>
+              <p>
+                No timbra sola. No cambia precios ni publicaciones. Lo que el comprador no factura en el mes queda
+                listo para la factura global del vendedor.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="permisos">
+        <div class="container">
+          <h2 id="permisos" class="section-title">Permisos y por qué</h2>
+          <div class="feature-grid">
+            <article class="feature-card">
+              <h3>Usuarios</h3>
+              <p>Para saber qué vendedor autorizó la aplicación y guardar su conexión, separada de las demás.</p>
+            </article>
+            <article class="feature-card">
+              <h3>Ventas y envíos</h3>
+              <p>
+                Lectura de la orden pagada y del envío para el ticket y para cuadrar el total. No se usan para modificar
+                la venta.
+              </p>
+            </article>
+            <article class="feature-card">
+              <h3>Facturación de una venta</h3>
+              <p>Para tomar el importe real de la compra, incluidos descuentos y envío, al armar el CFDI.</p>
+            </article>
+            <article class="feature-card">
+              <h3>Comunicaciones</h3>
+              <p>
+                Lectura del estado de la conversación y, solo si el vendedor lo enciende, un mensaje postventa con el
+                enlace de factura. El enlace es completo, sin acortadores.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="privacidad">
+        <div class="container">
+          <h2 id="privacidad" class="section-title">Privacidad</h2>
+          <p class="section-intro">
+            Se guardan el identificador de la orden, los artículos y los importes necesarios para facturar e imprimir.
+            El nombre y el domicilio de envío quedan cifrados. Los tokens de acceso no se muestran ni se escriben en
+            registros. El enlace de factura caduca, se usa una vez y no revela si otro enlace existe.
+            Quien quiera ejercer derechos sobre sus datos puede escribir a soporte@facturiva.com.
+            El aviso de privacidad está en
+            <a href="https://app.facturiva.com/aviso-de-privacidad">app.facturiva.com/aviso-de-privacidad</a>.
+          </p>
+        </div>
+      </section>
+
+      <section class="cta-band" aria-labelledby="contacto">
+        <div class="container cta-inner">
+          <h2 id="contacto">Contacto</h2>
+          <p>
+            Soluciones Tecnológicas de Infraestructura y Sistemas, S.A.S. de C.V. (Facturiva).<br />
+            soporte@facturiva.com · (55) 4000-0967
+          </p>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="mailto:soporte@facturiva.com">Escribir a soporte</a>
+            <a class="btn btn-outline" href="https://app.facturiva.com/login">Entrar a la app</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="../">
+            <img src="../assets/brand/facturiva_icon.svg" alt="" width="36" height="36" />
+            <span>Facturiva</span>
+          </a>
+        </div>
+        <div class="footer-legal">
+          <p>
+            © 2026 Facturiva. El logotipo de Mercado Libre es de sus titulares y se muestra para identificar la
+            integración.
+          </p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
