@@ -125,12 +125,37 @@ a:hover {
 .nav-main {
   display: none;
   align-items: center;
-  gap: 1.5rem;
+  gap: 1.25rem;
 }
 
 @media (min-width: 768px) {
   .nav-main {
     display: flex;
+  }
+
+  .brand,
+  .header-actions {
+    flex-shrink: 0;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .header-inner {
+    gap: 0.65rem;
+  }
+
+  .nav-main {
+    gap: 0.75rem;
+  }
+
+  .nav-main a {
+    font-size: 0.875rem;
+  }
+
+  .header-actions .btn {
+    padding: 0.5rem 0.75rem;
+    font-size: 0.8125rem;
+    white-space: nowrap;
   }
 }
 
@@ -139,6 +164,7 @@ a:hover {
   font-size: 0.9375rem;
   font-weight: 500;
   color: var(--slate-600);
+  white-space: nowrap;
 }
 
 .nav-main a:hover {
@@ -214,6 +240,7 @@ a:hover {
   position: relative;
   overflow: hidden;
   padding: 4rem 0 5rem;
+  scroll-margin-top: 4.75rem;
   background: linear-gradient(
     135deg,
     var(--brand-primary-darker) 0%,
@@ -305,6 +332,7 @@ a:hover {
 /* Sections */
 .section {
   padding: 4rem 0;
+  scroll-margin-top: 4.75rem;
 }
 
 .section-title {
@@ -366,6 +394,94 @@ a:hover {
   height: 2.5rem;
   margin-bottom: 1rem;
   color: var(--brand-primary-darker);
+}
+
+/* MCP */
+.mcp-section {
+  background: #fff;
+  border-top: 1px solid rgb(226 232 240 / 0.8);
+  border-bottom: 1px solid rgb(226 232 240 / 0.8);
+}
+
+.mcp-kicker {
+  margin: 0 0 0.75rem;
+  text-align: center;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--brand-primary-darker);
+}
+
+.mcp-section .section-intro {
+  max-width: 44rem;
+}
+
+.mcp-grid {
+  margin-bottom: 1.5rem;
+}
+
+.mcp-trust {
+  padding: 1.5rem;
+  border-radius: var(--radius-2xl);
+  border: 1px solid var(--brand-primary-muted);
+  background: linear-gradient(to bottom, var(--brand-primary-faint) 0%, #fff 55%);
+  box-shadow: var(--shadow-card);
+}
+
+.mcp-trust h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+  text-align: center;
+  color: var(--brand-ink);
+}
+
+.mcp-trust-lead {
+  margin: 0 auto 1.25rem;
+  max-width: 40rem;
+  text-align: center;
+  color: var(--slate-600);
+  font-size: 0.9375rem;
+}
+
+.mcp-trust-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  .mcp-trust-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.mcp-trust-item {
+  padding: 1rem;
+  background: #fff;
+  border: 1px solid rgb(226 232 240 / 0.9);
+  border-radius: var(--radius-xl);
+}
+
+.mcp-trust-item h4 {
+  margin: 0 0 0.35rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--brand-ink);
+}
+
+.mcp-trust-item p {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--slate-600);
+}
+
+.mcp-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: center;
+  margin-top: 1.5rem;
 }
 
 /* Plans — misma idea que billing/index */
@@ -456,6 +572,7 @@ a:hover {
 /* CTA band */
 .cta-band {
   padding: 3rem 0;
+  scroll-margin-top: 4.75rem;
   background: linear-gradient(180deg, var(--brand-surface) 0%, #fff 100%);
   border-top: 1px solid rgb(226 232 240 / 0.8);
 }
