@@ -25,16 +25,25 @@
           <img src="../assets/brand/facturiva_icon.svg" alt="" width="40" height="40" />
           <span>Facturiva</span>
         </a>
-        <nav class="nav-main" aria-label="Principal">
+        <nav class="nav-main" id="menu-principal" aria-label="Principal">
           <a href="../#caracteristicas">Características</a>
           <a href="../#mcp">MCP</a>
           <a href="../#planes">Planes</a>
           <a href="./">Mercado Libre</a>
+          <div class="nav-mobile-actions">
+            <a class="btn btn-outline" href="https://app.facturiva.com/login">Iniciar sesión</a>
+            <a class="btn btn-primary" href="https://app.facturiva.com/register">Crear cuenta</a>
+          </div>
         </nav>
         <div class="header-actions">
           <a class="btn btn-ghost" href="https://app.facturiva.com/login">Iniciar sesión</a>
           <a class="btn btn-primary" href="https://app.facturiva.com/register">Crear cuenta</a>
         </div>
+        <button type="button" class="nav-toggle" aria-controls="menu-principal" aria-expanded="false" aria-label="Abrir menú">
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+        </button>
       </div>
     </header>
     <main id="contenido">
@@ -178,5 +187,6 @@
         </div>
       </div>
     </footer>
+    <script src="../assets/js/main.js" defer></script>
   </body>
 </html>

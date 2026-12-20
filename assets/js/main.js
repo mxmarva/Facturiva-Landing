@@ -36,6 +36,50 @@
     });
   }
 
+  var toggle = document.querySelector(".nav-toggle");
+  var menu = document.getElementById("menu-principal");
+  if (toggle && menu) {
+    function setOpen(open) {
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      toggle.setAttribute("aria-label", open ? "Cerrar menú" : "Abrir menú");
+      menu.classList.toggle("is-open", open);
+    }
+
+    toggle.addEventListener("click", function () {
+      setOpen(toggle.getAttribute("aria-expanded") !== "true");
+    });
+
+    menu.addEventListener("click", function (e) {
+      if (e.target.closest("a")) {
+        setOpen(false);
+      }
+    });
+
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && toggle.getAttribute("aria-expanded") === "true") {
+        setOpen(false);
+        toggle.focus();
+      }
+    });
+
+    document.addEventListener("click", function (e) {
+      if (
+        toggle.getAttribute("aria-expanded") === "true" &&
+        !menu.contains(e.target) &&
+        !toggle.contains(e.target)
+      ) {
+        setOpen(false);
+      }
+    });
+
+    var mq = window.matchMedia("(min-width: 768px)");
+    mq.addEventListener("change", function () {
+      if (mq.matches) {
+        setOpen(false);
+      }
+    });
+  }
+
   var dialogs = Array.prototype.slice.call(document.querySelectorAll(".legal-dialog"));
   if (dialogs.length) {
     openDialogs(dialogs);
